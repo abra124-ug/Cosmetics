@@ -1,0 +1,1785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Beauty | Premium Cosmetics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      /* Global Styles */
+:root {
+    --primary-color: #ff6b98;
+    --secondary-color: #ff8fab;
+    --dark-color: #333;
+    --light-color: #f8f9fa;
+    --gray-color: #6c757d;
+    --light-gray: #e9ecef;
+    --white-color: #fff;
+    --black-color: #000;
+    --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: var(--dark-color);
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: var(--white-color);
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--secondary-color);
+    color: var(--white-color);
+    transform: translateY(-3px);
+    box-shadow: var(--box-shadow);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--white-color);
+    color: var(--white-color);
+}
+
+.btn-outline:hover {
+    background: var(--white-color);
+    color: var(--primary-color);
+}
+
+.btn-light {
+    background: var(--white-color);
+    color: var(--primary-color);
+}
+
+.btn-light:hover {
+    background: var(--light-gray);
+    color: var(--primary-color);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+    position: relative;
+    color: var(--dark-color);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: var(--primary-color);
+}
+
+/* Top Banner */
+.top-banner {
+    background: var(--dark-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+/* Header */
+header {
+    background: var(--white-color);
+    box-shadow: var(--box-shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.main-nav ul {
+    display: flex;
+}
+
+.main-nav ul li {
+    margin: 0 15px;
+}
+
+.main-nav ul li a {
+    font-weight: 500;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+}
+
+.header-icons a {
+    margin-left: 20px;
+    font-size: 1.2rem;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.mobile-menu-btn {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 80%;
+    max-width: 350px;
+    height: 100vh;
+    background: var(--white-color);
+    z-index: 1001;
+    transition: var(--transition);
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu.active {
+    left: 0;
+}
+
+.mobile-menu-header {
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.close-menu {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.mobile-menu ul {
+    padding: 20px;
+}
+
+.mobile-menu ul li {
+    margin-bottom: 20px;
+}
+
+.mobile-menu ul li a {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Search Box */
+.search-box {
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    background: var(--white-color);
+    z-index: 1001;
+    padding: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+}
+
+.search-box.active {
+    top: 0;
+}
+
+.search-box .container {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px 20px;
+    border: 1px solid var(--light-gray);
+    border-radius: 30px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-box button {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    margin-left: 15px;
+    color: var(--dark-color);
+    cursor: pointer;
+}
+
+.close-search {
+    font-size: 1.5rem;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+    height: 80vh;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    color: var(--white-color);
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Categories Section */
+.categories {
+    padding: 80px 0;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-item {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 250px;
+}
+
+.category-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.category-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--white-color);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.category-item:hover .category-overlay {
+    opacity: 1;
+}
+
+.category-item:hover img {
+    transform: scale(1.1);
+}
+
+.category-overlay h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+/* Products */
+.featured-products, .best-sellers {
+    padding: 80px 0;
+    background: var(--light-color);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--primary-color);
+    color: var(--white-color);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    z-index: 1;
+}
+
+.product-img {
+    height: 250px;
+    overflow: hidden;
+}
+
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.product-card:hover .product-img img {
+    transform: scale(1.1);
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-title {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.product-price {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.product-price .old-price {
+    text-decoration: line-through;
+    color: var(--gray-color);
+    font-size: 0.9rem;
+    margin-left: 5px;
+}
+
+.product-rating {
+    color: #ffc107;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.product-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-add-to-cart {
+    background: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+    flex: 1;
+}
+
+.btn-add-to-cart:hover {
+    background: var(--secondary-color);
+}
+
+.btn-quick-view {
+    background: var(--light-gray);
+    color: var(--dark-color);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-left: 10px;
+}
+
+.btn-quick-view:hover {
+    background: var(--gray-color);
+    color: var(--white-color);
+}
+
+/* Promo Banner */
+.promo-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    color: var(--white-color);
+    margin: 80px 0;
+}
+
+.banner-content {
+    max-width: 600px;
+}
+
+.banner-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.banner-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 80px 0;
+}
+
+.testimonial-slider {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.testimonial-item {
+    background: var(--white-color);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+    text-align: center;
+}
+
+.testimonial-content {
+    margin-bottom: 20px;
+}
+
+.testimonial-content p {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.rating {
+    color: #ffc107;
+}
+
+.testimonial-author img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.testimonial-author h4 {
+    font-weight: 600;
+}
+
+/* Newsletter */
+.newsletter {
+    background: var(--primary-color);
+    color: var(--white-color);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.newsletter form {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.newsletter input {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px 0 0 30px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.newsletter button {
+    border-radius: 0 30px 30px 0;
+    padding: 15px 30px;
+}
+
+/* Footer */
+footer {
+    background: var(--dark-color);
+    color: var(--white-color);
+    padding: 60px 0 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-col h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: var(--white-color);
+}
+
+.footer-col p {
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: var(--white-color);
+    font-size: 1.2rem;
+    transition: var(--transition);
+}
+
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    color: var(--light-gray);
+}
+
+.footer-col ul li a:hover {
+    color: var(--primary-color);
+}
+
+.footer-col ul li i {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment-methods i {
+    font-size: 1.5rem;
+    margin-left: 10px;
+}
+
+/* Shopping Cart Sidebar */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    max-width: 400px;
+    height: 100vh;
+    background: var(--white-color);
+    z-index: 1001;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-sidebar.active {
+    right: 0;
+}
+
+.cart-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--light-gray);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-header h3 {
+    font-size: 1.3rem;
+}
+
+.close-cart {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.cart-item {
+    display: flex;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.cart-item-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-right: 15px;
+}
+
+.cart-item-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-title {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.cart-item-price {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.cart-item-quantity {
+    display: flex;
+    align-items: center;
+}
+
+.cart-item-quantity button {
+    background: var(--light-gray);
+    border: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.cart-item-quantity input {
+    width: 40px;
+    text-align: center;
+    border: none;
+    margin: 0 5px;
+}
+
+.remove-item {
+    color: var(--gray-color);
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.empty-cart p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.cart-footer {
+    padding: 20px;
+    border-top: 1px solid var(--light-gray);
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.btn-checkout {
+    width: 100%;
+    text-align: center;
+}
+
+/* Quick View Modal */
+.quick-view-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1002;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+}
+
+.quick-view-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.quick-view-content {
+    background: var(--white-color);
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 10px;
+    display: flex;
+    position: relative;
+}
+
+.close-quick-view {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.quick-view-left {
+    flex: 1;
+    padding: 30px;
+}
+
+.quick-view-left img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.quick-view-right {
+    flex: 1;
+    padding: 30px;
+}
+
+.quick-view-title {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.quick-view-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.quick-view-rating {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.quick-view-rating .stars {
+    margin-right: 10px;
+}
+
+.quick-view-rating .review-count {
+    color: var(--gray-color);
+    font-size: 0.9rem;
+}
+
+.quick-view-desc {
+    margin-bottom: 25px;
+    color: var(--gray-color);
+}
+
+.quick-view-options {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.quantity-selector button {
+    width: 35px;
+    height: 35px;
+    background: var(--light-gray);
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.quantity-selector input {
+    width: 50px;
+    height: 35px;
+    text-align: center;
+    border: 1px solid var(--light-gray);
+}
+
+.btn-add-to-cart {
+    flex: 1;
+}
+
+.quick-view-meta {
+    border-top: 1px solid var(--light-gray);
+    padding-top: 20px;
+}
+
+.quick-view-meta p {
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.quick-view-meta p span:first-child {
+    font-weight: 600;
+    min-width: 80px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .product-grid, .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .testimonial-slider {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .quick-view-content {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .product-grid, .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .testimonial-slider {
+        grid-template-columns: 1fr;
+    }
+    
+    .promo-banner {
+        height: 300px;
+    }
+    
+    .banner-content h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        height: 60vh;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .product-grid, .category-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .payment-methods {
+        margin-top: 15px;
+    }
+    
+    .newsletter form {
+        flex-direction: column;
+    }
+    
+    .newsletter input {
+        border-radius: 30px;
+        margin-bottom: 10px;
+    }
+    
+    .newsletter button {
+        border-radius: 30px;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <p>Free shipping on orders over $50 | Use code BEAUTY20 for 20% off</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">GLAMOUR</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="#" id="search-btn"><i class="fas fa-search"></i></a>
+                <a href="#" id="user-btn"><i class="fas fa-user"></i></a>
+                <a href="#" id="cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+                <div class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="close-menu" id="close-menu">&times;</span>
+        </div>
+        <ul>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Search Box -->
+    <div class="search-box" id="search-box">
+        <div class="container">
+            <input type="text" placeholder="Search for products...">
+            <button><i class="fas fa-search"></i></button>
+            <span class="close-search" id="close-search">&times;</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover Your Beauty</h1>
+                <p>Premium cosmetics crafted with care for your unique glow</p>
+                <a href="#" class="btn">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Makeup">
+                    <div class="category-overlay">
+                        <h3>Makeup</h3>
+                        <a href="#" class="btn btn-outline">View All</a>
+                    </div>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Skincare">
+                    <div class="category-overlay">
+                        <h3>Skincare</h3>
+                        <a href="#" class="btn btn-outline">View All</a>
+                    </div>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Haircare">
+                    <div class="category-overlay">
+                        <h3>Haircare</h3>
+                        <a href="#" class="btn btn-outline">View All</a>
+                    </div>
+                </div>
+                <div class="category-item">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Fragrance">
+                    <div class="category-overlay">
+                        <h3>Fragrance</h3>
+                        <a href="#" class="btn btn-outline">View All</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="product-grid" id="featured-products">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Section -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>Summer Collection</h2>
+                <p>Get ready for summer with our limited edition collection</p>
+                <a href="#" class="btn btn-light">Explore Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="best-sellers">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <div class="product-grid" id="best-sellers">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"The quality of these products is exceptional. My skin has never looked better!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah J.">
+                        <h4>Sarah J.</h4>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"I'm obsessed with the new lipstick shades. Perfect color payoff and so moisturizing!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria K.">
+                        <h4>Maria K.</h4>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"Fast shipping and amazing customer service. Will definitely order again!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily T.">
+                        <h4>Emily T.</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join Our Beauty Community</h2>
+                <p>Subscribe to get exclusive offers, beauty tips, and early access to new products</p>
+                <form>
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Glamour Beauty</h3>
+                    <p>Premium cosmetics for everyone. Cruelty-free, vegan options available.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#">Makeup</a></li>
+                        <li><a href="#">Skincare</a></li>
+                        <li><a href="#">Haircare</a></li>
+                        <li><a href="#">Fragrance</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Help</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Nakawa Kampala</li>
+                        <li><i class="fas fa-phone"></i> +25670000000</li>
+                        <li><i class="fas fa-envelope"></i> hello@glamourbeauty.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Glamour Beauty. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <span class="close-cart" id="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be loaded here -->
+            <div class="empty-cart">
+                <p>Your cart is empty</p>
+                <a href="#" class="btn">Continue Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <a href="#" class="btn btn-checkout">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div class="quick-view-modal" id="quick-view-modal">
+        <div class="quick-view-content">
+            <span class="close-quick-view" id="close-quick-view">&times;</span>
+            <div class="quick-view-left">
+                <img id="quick-view-img" src="" alt="">
+            </div>
+            <div class="quick-view-right">
+                <h3 id="quick-view-title"></h3>
+                <div class="quick-view-price" id="quick-view-price"></div>
+                <div class="quick-view-rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="review-count">(42 reviews)</span>
+                </div>
+                <p id="quick-view-desc"></p>
+                <div class="quick-view-options">
+                    <div class="quantity-selector">
+                        <button class="quantity-minus">-</button>
+                        <input type="number" value="1" min="1" id="quick-view-quantity">
+                        <button class="quantity-plus">+</button>
+                    </div>
+                    <button class="btn btn-add-to-cart" id="add-to-cart-quick">Add to Cart</button>
+                </div>
+                <div class="quick-view-meta">
+                    <p><span>Category:</span> <span id="quick-view-category"></span></p>
+                    <p><span>SKU:</span> GLM-<span id="quick-view-sku"></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const closeMenu = document.getElementById('close-menu');
+    
+    mobileMenuBtn.addEventListener('click', function() {
+        mobileMenu.classList.add('active');
+    });
+    
+    closeMenu.addEventListener('click', function() {
+        mobileMenu.classList.remove('active');
+    });
+    
+    // Search Toggle
+    const searchBtn = document.getElementById('search-btn');
+    const searchBox = document.getElementById('search-box');
+    const closeSearch = document.getElementById('close-search');
+    
+    searchBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        searchBox.classList.add('active');
+    });
+    
+    closeSearch.addEventListener('click', function() {
+        searchBox.classList.remove('active');
+    });
+    
+    // Cart Toggle
+    const cartBtn = document.getElementById('cart-btn');
+    const cartSidebar = document.getElementById('cart-sidebar');
+    const closeCart = document.getElementById('close-cart');
+    
+    cartBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        cartSidebar.classList.add('active');
+    });
+    
+    closeCart.addEventListener('click', function() {
+        cartSidebar.classList.remove('active');
+    });
+    
+    // Product Data
+    const products = [
+        {
+            id: 1,
+            title: "Radiant Glow Serum",
+            price: 42.99,
+            oldPrice: 49.99,
+            image: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Skincare",
+            sku: "1001",
+            description: "Our best-selling serum with hyaluronic acid and vitamin C for a radiant, youthful glow. Suitable for all skin types."
+        },
+        {
+            id: 2,
+            title: "Matte Liquid Lipstick",
+            price: 19.99,
+            oldPrice: 24.99,
+            image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Makeup",
+            sku: "2001",
+            description: "Long-lasting matte lipstick with a comfortable feel. Available in 12 vibrant shades."
+        },
+        {
+            id: 3,
+            title: "Hydrating Face Cream",
+            price: 34.99,
+            image: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Skincare",
+            sku: "1002",
+            description: "24-hour hydration with ceramides and natural oils. Perfect for dry and sensitive skin."
+        },
+        {
+            id: 4,
+            title: "Volume Mascara",
+            price: 22.99,
+            oldPrice: 27.99,
+            image: "https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Makeup",
+            sku: "2002",
+            description: "Lengthens and volumizes lashes without clumping. Water-resistant formula."
+        },
+        {
+            id: 5,
+            title: "Repairing Hair Mask",
+            price: 28.99,
+            image: "https://images.unsplash.com/photo-1608248543803-ba870f61a007?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Haircare",
+            sku: "3001",
+            description: "Deep conditioning treatment for damaged hair. With keratin and argan oil."
+        },
+        {
+            id: 6,
+            title: "Eau de Parfum",
+            price: 59.99,
+            oldPrice: 69.99,
+            image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Fragrance",
+            sku: "4001",
+            description: "Signature floral scent with notes of jasmine, rose and vanilla. Long-lasting fragrance."
+        },
+        {
+            id: 7,
+            title: "Mineral Sunscreen",
+            price: 26.99,
+            image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Skincare",
+            sku: "1003",
+            description: "Broad spectrum SPF 50 protection with zinc oxide. Lightweight and non-greasy."
+        },
+        {
+            id: 8,
+            title: "Eyeshadow Palette",
+            price: 39.99,
+            image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
+            category: "Makeup",
+            sku: "2003",
+            description: "12 highly pigmented shades in matte and shimmer finishes. Blendable and long-wearing."
+        }
+    ];
+    
+    // Featured Products
+    const featuredProductsContainer = document.getElementById('featured-products');
+    const bestSellersContainer = document.getElementById('best-sellers');
+    
+    // Display Featured Products
+    products.slice(0, 4).forEach(product => {
+        featuredProductsContainer.appendChild(createProductCard(product));
+    });
+    
+    // Display Best Sellers
+    products.slice(4, 8).forEach(product => {
+        bestSellersContainer.appendChild(createProductCard(product));
+    });
+    
+    // Create Product Card
+    function createProductCard(product) {
+        const productCard = document.createElement('div');
+        productCard.className = 'product-card';
+        
+        let badge = '';
+        if (product.oldPrice) {
+            badge = `<span class="product-badge">Sale</span>`;
+        }
+        
+        let oldPrice = '';
+        if (product.oldPrice) {
+            oldPrice = `<span class="old-price">$${product.oldPrice.toFixed(2)}</span>`;
+        }
+        
+        productCard.innerHTML = `
+            ${badge}
+            <div class="product-img">
+                <img src="${product.image}" alt="${product.title}">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">${product.title}</h3>
+                <div class="product-price">
+                    $${product.price.toFixed(2)} ${oldPrice}
+                </div>
+                <div class="product-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span>(42)</span>
+                </div>
+                <div class="product-actions">
+                    <button class="btn-add-to-cart" data-id="${product.id}">Add to Cart</button>
+                    <button class="btn-quick-view" data-id="${product.id}">Quick View</button>
+                </div>
+            </div>
+        `;
+        
+        return productCard;
+    }
+    
+    // Quick View Modal
+    const quickViewModal = document.getElementById('quick-view-modal');
+    const closeQuickView = document.getElementById('close-quick-view');
+    const quickViewTitle = document.getElementById('quick-view-title');
+    const quickViewPrice = document.getElementById('quick-view-price');
+    const quickViewImg = document.getElementById('quick-view-img');
+    const quickViewDesc = document.getElementById('quick-view-desc');
+    const quickViewCategory = document.getElementById('quick-view-category');
+    const quickViewSku = document.getElementById('quick-view-sku');
+    const addToCartQuick = document.getElementById('add-to-cart-quick');
+    
+    // Open Quick View
+    document.addEventListener('click', function(e) {
+        if (e.target.classList.contains('btn-quick-view')) {
+            e.preventDefault();
+            const productId = parseInt(e.target.getAttribute('data-id'));
+            const product = products.find(p => p.id === productId);
+            
+            quickViewTitle.textContent = product.title;
+            
+            if (product.oldPrice) {
+                quickViewPrice.innerHTML = `$${product.price.toFixed(2)} <span class="old-price">$${product.oldPrice.toFixed(2)}</span>`;
+            } else {
+                quickViewPrice.textContent = `$${product.price.toFixed(2)}`;
+            }
+            
+            quickViewImg.src = product.image;
+            quickViewDesc.textContent = product.description;
+            quickViewCategory.textContent = product.category;
+            quickViewSku.textContent = product.sku;
+            addToCartQuick.setAttribute('data-id', product.id);
+            
+            quickViewModal.classList.add('active');
+        }
+    });
+    
+    // Close Quick View
+    closeQuickView.addEventListener('click', function() {
+        quickViewModal.classList.remove('active');
+    });
+    
+    // Quantity Selector
+    const quantityInput = document.getElementById('quick-view-quantity');
+    const quantityPlus = document.querySelector('.quantity-plus');
+    const quantityMinus = document.querySelector('.quantity-minus');
+    
+    quantityPlus.addEventListener('click', function() {
+        quantityInput.value = parseInt(quantityInput.value) + 1;
+    });
+    
+    quantityMinus.addEventListener('click', function() {
+        if (parseInt(quantityInput.value) > 1) {
+            quantityInput.value = parseInt(quantityInput.value) - 1;
+        }
+    });
+    
+    // Shopping Cart Functionality
+    let cart = [];
+    const cartItemsContainer = document.getElementById('cart-items');
+    const cartSubtotal = document.getElementById('cart-subtotal');
+    const cartCount = document.querySelector('.cart-count');
+    
+    // Add to Cart
+    document.addEventListener('click', function(e) {
+        if (e.target.classList.contains('btn-add-to-cart')) {
+            e.preventDefault();
+            const productId = parseInt(e.target.getAttribute('data-id'));
+            const product = products.find(p => p.id === productId);
+            let quantity = 1;
+            
+            if (e.target.id === 'add-to-cart-quick') {
+                quantity = parseInt(quantityInput.value);
+            }
+            
+            addToCart(product, quantity);
+        }
+    });
+    
+    function addToCart(product, quantity = 1) {
+        const existingItem = cart.find(item => item.id === product.id);
+        
+        if (existingItem) {
+            existingItem.quantity += quantity;
+        } else {
+            cart.push({
+                id: product.id,
+                title: product.title,
+                price: product.price,
+                image: product.image,
+                quantity: quantity
+            });
+        }
+        
+        updateCart();
+        
+        // Show notification
+        const notification = document.createElement('div');
+        notification.className = 'notification';
+        notification.innerHTML = `
+            <i class="fas fa-check-circle"></i>
+            <span>${quantity} ${quantity > 1 ? 'items' : 'item'} added to cart</span>
+        `;
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+            notification.classList.add('show');
+        }, 10);
+        
+        setTimeout(() => {
+            notification.classList.remove('show');
+            setTimeout(() => {
+                document.body.removeChild(notification);
+            }, 300);
+        }, 3000);
+    }
+    
+    // Update Cart
+    function updateCart() {
+        // Update cart count
+        const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+        cartCount.textContent = totalItems;
+        
+        // Save to localStorage
+        localStorage.setItem('cart', JSON.stringify(cart));
+        
+        // Update cart items
+        if (cart.length === 0) {
+            cartItemsContainer.innerHTML = `
+                <div class="empty-cart">
+                    <p>Your cart is empty</p>
+                    <a href="#" class="btn">Continue Shopping</a>
+                </div>
+            `;
+            cartSubtotal.textContent = '$0.00';
+            return;
+        }
+        
+        cartItemsContainer.innerHTML = '';
+        let subtotal = 0;
+        
+        cart.forEach(item => {
+            const itemTotal = item.price * item.quantity;
+            subtotal += itemTotal;
+            
+            const cartItem = document.createElement('div');
+            cartItem.className = 'cart-item';
+            cartItem.innerHTML = `
+                <div class="cart-item-img">
+                    <img src="${item.image}" alt="${item.title}">
+                </div>
+                <div class="cart-item-info">
+                    <h4 class="cart-item-title">${item.title}</h4>
+                    <div class="cart-item-price">$${item.price.toFixed(2)}</div>
+                    <div class="cart-item-quantity">
+                        <button class="quantity-minus" data-id="${item.id}">-</button>
+                        <input type="number" value="${item.quantity}" min="1" data-id="${item.id}">
+                        <button class="quantity-plus" data-id="${item.id}">+</button>
+                        <span class="remove-item" data-id="${item.id}"><i class="fas fa-times"></i></span>
+                    </div>
+                </div>
+            `;
+            
+            cartItemsContainer.appendChild(cartItem);
+        });
+        
+        cartSubtotal.textContent = `$${subtotal.toFixed(2)}`;
+    }
+    
+    // Cart Quantity Controls
+    cartItemsContainer.addEventListener('click', function(e) {
+        const productId = parseInt(e.target.getAttribute('data-id'));
+        const item = cart.find(item => item.id === productId);
+        
+        if (e.target.classList.contains('quantity-minus')) {
+            if (item.quantity > 1) {
+                item.quantity--;
+                updateCart();
+            }
+        }
+        
+        if (e.target.classList.contains('quantity-plus')) {
+            item.quantity++;
+            updateCart();
+        }
+        
+        if (e.target.classList.contains('remove-item') || e.target.parentElement.classList.contains('remove-item')) {
+            cart = cart.filter(item => item.id !== productId);
+            updateCart();
+        }
+    });
+    
+    // Cart Quantity Input Change
+    cartItemsContainer.addEventListener('change', function(e) {
+        if (e.target.tagName === 'INPUT' && e.target.type === 'number') {
+            const productId = parseInt(e.target.getAttribute('data-id'));
+            const item = cart.find(item => item.id === productId);
+            const newQuantity = parseInt(e.target.value);
+            
+            if (newQuantity >= 1) {
+                item.quantity = newQuantity;
+                updateCart();
+            } else {
+                e.target.value = item.quantity;
+            }
+        }
+    });
+    
+    // Load Cart from localStorage
+    if (localStorage.getItem('cart')) {
+        cart = JSON.parse(localStorage.getItem('cart'));
+        updateCart();
+    }
+    
+    // Close modals when clicking outside
+    window.addEventListener('click', function(e) {
+        if (e.target === quickViewModal) {
+            quickViewModal.classList.remove('active');
+        }
+        
+        if (e.target === cartSidebar) {
+            cartSidebar.classList.remove('active');
+        }
+    });
+});
+
+// Notification Styles (added via JavaScript to avoid FOUC)
+const notificationStyles = document.createElement('style');
+notificationStyles.textContent = `
+.notification {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4CAF50;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1003;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.notification.show {
+    opacity: 1;
+}
+
+.notification i {
+    font-size: 1.2rem;
+}
+`;
+document.head.appendChild(notificationStyles);
+    </script>
+
+</body>
+</html>
